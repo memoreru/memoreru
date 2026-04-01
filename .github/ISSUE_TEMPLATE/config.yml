@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://memoreru.com/api/docs
+    about: Check the API documentation
+  - name: CLI
+    url: https://github.com/memoreru/memoreru-cli
+    about: For CLI-specific issues, please use the CLI repository
